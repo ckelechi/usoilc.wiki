@@ -1,0 +1,44 @@
+# Transcode or Corpus of the USOILC Wiki
+
+Welcome to the documentation for Usoilc transcode.
+
+We refer to it as a transcode because the corpus here has been transcoded (hand-typed or copied). 
+And stands independent of the monography which is a purchasable booklet. In this respect you 
+should think of these adapted pages as 'scholar's notes) made accessible for a web audience. 
+
+## Quick Links
+- [[About the Manuscript]]
+- [[History & Overview]]
+- [[Access Guides: quick suggestions]]
+
+## Overview & History
+
+Standard Igbo (SI or Igbo Izugbe) has supervened for half a century. In 1961 Dr Onwu's name (secretrary of SPILC - Society for the Promotion of Igbo Language and Culture/Custom) lent his name to the writing orthography of Igbo. This standard Igbo was adequate for most uses private and academic but it wasn't without some unique weaknesses. One such weakness was the lack of symbols for all possible speech sounds (a phonemic weakness). There were others. Standard Igbo however has been used by teachers and by others to train graduates and adepts of Igbo Language since its promulgation. By 2011 (50 years after 1961) it had become evident that some new development push was necessary to harmonize Igbo's direction. _**The Unified Standard Orthography for the Igbo Language Cluster**_ was the result of that push. Professor Ohiri in her 2013 book, _Igbo Speech Varieties_ describes some of 
+the occasions of its unique history and some justification for its introduction.
+
+History of the USOIC 
+
+P.52. 
+One of the criticisms levelled against the official (Ọnwụ) Igbo Orthography of 1961 is that it does not represent some important sounds in many Igbo speech varieties. This is especially so with regard to aspiration and nasalisation which are distinctive in the speech of many groups. An opportunity came to remedy this situation when, in 2011, the Centre for Advanced Studies of African Society (CASAS) based in Cape Town, South Africa included Igbo in its Africa-wide harmonisation and standardisation of African languages project. 
+
+The harmonisation of the Igbo 
+P.53.
+cluster alongside Hausa, Ijaw and Yoruba formed part of the Nigerian component of the Africa-wide work. In Nigeria, CASAS executed the project in collaboration with the Centre for Black and African Arts and Civilization (CBAAC), an arm of the Federal Ministry of Tourism, Culture and National Orientation. 
+
+The Igbo technical orthographic team consisted of the following university staff: Prof. E. Nolue Emenanjo, Prof. Ozo-Mekuri Ndimele, Prof. Ohiri-Aniche, Dr.(Mrs.) Roseline Alerechi, Dr. (Mrs.) C.Eme, Miss Justina Ogbonna and Miss Franca Okumo. They collaborated in the work with the following staff of CBAAC, Lagos: Dr. Anthony C.Onwumah, Director CBAAC, as well as with Dr. Anderson Chebanne, a language expert nominated by CASAS. The Yoruba team included representatives from Nigeria, Benin and Togo while the Hausa team had representatives from Nigeria, Niger, Cameroon, Ghana and Chad. After a series of workshops held in Lagos and Port Harcourt between October and November 2011 by the Igbo team, a draft harmonized and standardized orthography of the Igbo language cluster was produced. This draft was finally examined and critiqued at a workshop held in Johannesburg. South Africa in December 2011. The workshop brought together the representatives of each of the four Nigerian orthography teams (viz: Hausa, Igbo, Ijaw and Yoruba) and language experts who have been working on the CASAS Africa-wide harmonization and standardization of African languages project. 
+
+P.54.
+The Igbo cluster unified orthography tried to harmonize all existing Igbo varieties orthographies. For instance, the existing 36 alphabetic symbols of the official Igbo (Ọnwụ) orthography are kept intact while symbols from the orthographies of other speech varieties of the cluster are incorporated. As explained on page 3 of the harmonized orthography booklet: 
+"This harmonization does not entail proscribing varieties and any speech form that people currently speak: rather it provides a writing resource for those related varieties. It also seeks to provide an orthography for those varieties that hitherto have not been reduced to writing". 
+The monograph added that the orthography was essentially a (sic) reference material for teachers, writers, publishers, researchers and all others who need it for whatever purpose including dialect study, oral literature, historical research, etc.
+
+
+## About the Manuscript
+
+This repository contains files, transcoded manuscripts, links and downloadable portable document files. There are also transcriptions and high-resolution 
+images (pages) of the USOILC manuscript...
+
+
+## Methods of access (Access Guides: quick suggestions)
+
+Multimodal. ____
