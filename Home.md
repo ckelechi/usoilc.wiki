@@ -69,3 +69,5 @@ https://openlibrary.org/books/OL30834537M/A_unified_standard_orthography_for_the
 
 ## Citations 
 ¹,²,³  Chinyere Ohiri, _Igbo Speech Varieties_, pp [52-54],  first published 2013, SOLO media International Ltd. ISBN 978-978-933-587-9, published by Centre for Igbo Arts and Culture, 6, Bamako Crescent, Wuse Zone 1 Abuja. 
+
+The Meta language guide describing the older orthography on which SI is based is housed here too. Please look for it as a pdf file labelled Ọnwụ's Orthography. This manuscript or the transcode (usoilc) may be considered analogous. The older orthography's inclusion here carries special citation status. This copy was digitised by madam _Nkiru Frances W. Pritchett_ of of SPILCA. It is of fairly wide distribution having been made into many copies, using digital technologies. 
