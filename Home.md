@@ -57,9 +57,9 @@ download any things. Space may be restricted on target, end or edge systems or t
 
 Truly multimodal.
 
-## Realworld Links to the manuscript /booklet
+## Realworld Links to the manuscript booklet
 
-The booklet can be procured for money by following these links to libraries and bookstores 
+The booklet can be procured for money or by following these links to libraries and bookstores 
 that stock them: 
 
 https://www.uwc.ac.za/news-and-announcements/publications/monograph-series-no-242year-2011a-unified-standard-orthography-for-the-igbo-language-cluster-nigeria
