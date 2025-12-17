@@ -2,15 +2,15 @@
 
 Welcome to the documentation (Wiki) for the USOILC transcode.
 
-We refer to it as a transcode because the corpus here has been transcoded (hand-typed or copied). 
-And stands independent of the monography which is a purchasable booklet. In this respect you 
-should think of these adapted pages as 'scholar's notes) made accessible for a web audience. 
+We refer to it as a transcode because the corpus here has been transcoded (typed, hand-coded or copied) 
+and stands independent of the monograph which is a purchasable booklet. In this respect you 
+should think of these adapted pages as 'scholar's notes made accessible for a web audience. 
 
 ## Quick Links
 - [[About the Manuscript]]
 - [[History & Overview]]
 - [[Access Guides: quick suggestions]]
-- [[Realworld links to the actual manuscript]]
+- [[Real world links to the actual manuscript]]
 
 ## Overview & History
 
