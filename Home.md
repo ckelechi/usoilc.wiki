@@ -10,6 +10,7 @@ should think of these adapted pages as 'scholar's notes) made accessible for a w
 - [[About the Manuscript]]
 - [[History & Overview]]
 - [[Access Guides: quick suggestions]]
+- [[Realworld links to the actual manuscript]]
 
 ## Overview & History
 
@@ -43,22 +44,23 @@ images (pages) of the USOILC manuscript...
 
 Multimodal. ____
 
-
 Access methods to the manuscript include direct access on the repository (GitHub site) by clicking on corpus.pdf and viewing the pages directly on the
 repository.
 
 Alternatively corpus.pdf can be downloaded for offsite, offline viewing, printing etc.
 
 Downloading the file usoilc.zip provides access to all the pages of the manuscript as independent pages. Unzipping the contents of the zipped folder into a folder on your computer or your device and then accessing index.html via a browser gives you the whole manuscript (transcoded) in an eBook 
-format. However accessing the images folder within the zipped file grants you page by page access (as images) for special citeability or extra
-portability.
+format. However accessing the images folder within the zipped file grants you page by page access (as images) for special citeability or extra portability.
 
 The same page by page access might be afforded to viewers who prefer to view the material online without having to 
-download any things. Space may be restricted on target, end or edge systems or they may not owners of the systems at use 
-during that time, then, access may be enjoyed through using the link embedded and accessible via the ReadMe page here at 
-the repository. This should lead to an online USOILC document viewer. These particularly pages are hosted in a decentralised 
-manner across the wider internet through the interplanetary file system (or IPFS). Whatever may be thought of 
-all these methods, they afford wide means of access for the transcoded notes and are aimed at providing the most access 
-for the manuscript.
+download any things. Space may be restricted on target, end or edge systems or they may not owners of the systems at use during that time, then, access may be enjoyed through using the link embedded and accessible via the ReadMe page here at the repository. This should lead to an online USOILC document viewer. These particularly pages are hosted in a decentralised manner across the wider internet through the interplanetary file system (or IPFS). Whatever may be thought of all these methods, they afford wide means of access for the transcoded notes and are aimed at providing the most access for the manuscript.
 
 Truly multimodal.
+
+## Realworld Links to the manuscript /booklet
+
+The booklet can be procured for money by following these links to libraries and bookstores 
+that stock them: 
+
+https://www.uwc.ac.za/news-and-announcements/publications/monograph-series-no-242year-2011a-unified-standard-orthography-for-the-igbo-language-cluster-nigeria
+
