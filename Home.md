@@ -50,7 +50,7 @@ repository.
 Alternatively corpus.pdf can be downloaded for offsite, offline viewing, printing etc.
 
 Downloading the file usoilc.zip provides access to all the pages of the manuscript as independent pages. Unzipping the contents of the zipped folder into a folder on your computer or your device and then accessing index.html via a browser gives you the whole manuscript (transcoded) in an eBook 
-format. However accesses the images folder gives you page by page access as images for special cite ability or extra
+format. However accessing the images folder within the zipped file grants you page by page access (as images) for special citeability or extra
 portability.
 
 The same page by page access might be afforded to viewers who prefer to view the material online without having to 
