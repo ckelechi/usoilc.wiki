@@ -16,7 +16,7 @@ should think of these adapted pages as 'scholar's notes) made accessible for a w
 Standard Igbo (SI or Igbo Izugbe) has supervened for half a century. In 1961 Dr Onwu's name (secretrary of SPILC - Society for the Promotion of Igbo Language and Culture/Custom) lent his name to the writing orthography of Igbo. This standard Igbo was adequate for most uses private and academic but it wasn't without some unique weaknesses. One such weakness was the lack of symbols for all possible speech sounds (a phonemic weakness). There were others. Standard Igbo however has been used by teachers and by others to train graduates and adepts of Igbo Language since its promulgation. By 2011 (50 years after 1961) it had become evident that some new development push was necessary to harmonize Igbo's direction. _**The Unified Standard Orthography for the Igbo Language Cluster**_ was the result of that push. Professor Ohiri in her 2013 book, _Igbo Speech Varieties_ describes some of 
 the occasions of its unique history and some justification for its introduction.
 
-History of the USOIC 
+'History of the USOILC (pages from Igbo Speech Varieties)'
 
 P.52. 
 One of the criticisms levelled against the official (Ọnwụ) Igbo Orthography of 1961 is that it does not represent some important sounds in many Igbo speech varieties. This is especially so with regard to aspiration and nasalisation which are distinctive in the speech of many groups. An opportunity came to remedy this situation when, in 2011, the Centre for Advanced Studies of African Society (CASAS) based in Cape Town, South Africa included Igbo in its Africa-wide harmonisation and standardisation of African languages project. 
