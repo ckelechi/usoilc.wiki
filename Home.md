@@ -1,6 +1,6 @@
 # Transcode or Corpus of the USOILC Wiki
 
-Welcome to the documentation for Usoilc transcode.
+Welcome to the documentation (Wiki) for the USOILC transcode.
 
 We refer to it as a transcode because the corpus here has been transcoded (hand-typed or copied). 
 And stands independent of the monography which is a purchasable booklet. In this respect you 
@@ -42,3 +42,23 @@ images (pages) of the USOILC manuscript...
 ## Methods of access (Access Guides: quick suggestions)
 
 Multimodal. ____
+
+
+Access methods to the manuscript include direct access on the repository (GitHub site) by clicking on corpus.pdf and viewing the pages directly on the
+repository.
+
+Alternatively corpus.pdf can be downloaded for offsite, offline viewing, printing etc.
+
+Downloading the file usoilc.zip provides access to all the pages of the manuscript as independent pages. Unzipping the contents of the zipped folder into a folder on your computer or your device and then accessing index.html via a browser gives you the whole manuscript (transcoded) in an eBook 
+format. However accesses the images folder gives you page by page access as images for special cite ability or extra
+portability.
+
+The same page by page access might be afforded to viewers who prefer to view the material online without having to 
+download any things. Space may be restricted on target, end or edge systems or they may not owners of the systems at use 
+during that time, then, access may be enjoyed through using the link embedded and accessible via the ReadMe page here at 
+the repository. This should lead to an online USOILC document viewer. These particularly pages are hosted in a decentralised 
+manner across the wider internet through the interplanetary file system (or IPFS). Whatever may be thought of 
+all these methods, they afford wide means of access for the transcoded notes and are aimed at providing the most access 
+for the manuscript.
+
+Truly multimodal.
