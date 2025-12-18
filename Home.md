@@ -8,6 +8,7 @@ should think of these adapted pages as 'scholar's notes made accessible for a we
 
 ## Quick Links
 - [[About the Manuscript]]
+- [[Contents & Structure]]
 - [[History & Overview]]
 - [[Access Guides: quick suggestions]]
 - [[Real world links to the actual manuscript]]
@@ -39,6 +40,16 @@ The monograph added that the orthography was essentially a (sic) reference mater
 
 This repository contains files, transcoded manuscripts, links and downloadable portable document files. There are also transcriptions and high-resolution 
 images (pages) of the USOILC manuscript...
+
+## Contents and Structure
+
+This transcode keeps faith and page-parity with the monograph. So that 
+page 1 in the monograph booklet is page 1 in the transcode until the 
+Afterword of the transcode which gives a justification for its existence. 
+There is also one correction of the rendition of the word Tiger in the 
+monograph which is correctly incorrectly translated as agụ in the sample
+text. Agụ is the animal referred to as leopard in the language and culture
+and those corrections are made in the transcoded text, deliberately. 
 
 
 ## Methods of access (Access Guides: quick suggestions)
