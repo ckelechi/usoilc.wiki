@@ -16,7 +16,7 @@ should think of these adapted pages as 'scholar's notes made accessible for a we
 
 ## Overview & History
 
-Standard Igbo (SI or Igbo Izugbe) has supervened for half a century. In 1961 Dr Onwu's name (secretrary of SPILC - Society for the Promotion of Igbo Language and Culture/Custom) lent his name to the writing orthography of Igbo. This standard Igbo was adequate for most uses private and academic but it wasn't without some unique weaknesses. One such weakness was the lack of symbols for all possible speech sounds (a phonemic weakness). There were others. Standard Igbo however has been used by teachers and by others to train graduates and adepts of Igbo Language since its promulgation. By 2011 (50 years after 1961) it had become evident that some new development push was necessary to harmonize Igbo's direction. _**The Unified Standard Orthography for the Igbo Language Cluster**_ was the result of that push. Professor Ohiri in her 2013 book, _Igbo Speech Varieties_ describes some of 
+Standard Igbo (SI or Igbo Izugbe) has supervened for half a century. In 1961 Dr Onwu's name (secretary of SPILC - Society for the Promotion of Igbo Language and Culture/Custom) lent his name to the writing orthography of Igbo. This standard Igbo was adequate for most uses private and academic but it wasn't without some unique weaknesses. One such weakness was the lack of symbols for all possible speech sounds (a phonemic weakness). There were others. Standard Igbo however has been used by teachers and by others to train graduates and adepts of Igbo Language since its promulgation. By 2011 (50 years after 1961) it had become evident that a new developmental push was necessary to harmonize Igbo's direction. _**The Unified Standard Orthography for the Igbo Language Cluster**_ was the result of that push. Professor Ohiri in her 2013 book, _Igbo Speech Varieties_ describes some of 
 the occasions of its unique history and some justification for its introduction.
 
 'History of the USOILC (pages from Igbo Speech Varieties)'
@@ -69,7 +69,7 @@ download any things. Space may be restricted on target, end or edge systems or t
 
 Truly multimodal.
 
-## Realworld Links to the manuscript booklet
+## Real world Links to the manuscript booklet
 
 The booklet can be procured for money or by following these links to libraries and bookstores 
 that stock them: 
