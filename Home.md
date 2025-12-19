@@ -45,11 +45,13 @@ images (pages) of the USOILC manuscript...
 
 This transcode keeps faith and page-parity with the monograph. So that 
 page 1 in the monograph booklet is page 1 in the transcode until the 
-Afterword of the transcode which gives a justification for its existence. 
-There is also one correction of the rendition of the word Tiger in the 
+'Afterword' section of the transcode which provides a justification for its existence. 
+There is one correction of the word Tiger in the 
 monograph which is correctly incorrectly translated as agụ in the sample
 text. Agụ is the animal referred to as leopard in the language and culture
-and those corrections are made in the transcoded text, deliberately. 
+and those corrections are made in the transcoded text, deliberately. This 
+is really the only material difference in the re-rendered text in the 
+transcode. 
 
 
 ## Methods of access (Access Guides: quick suggestions)
